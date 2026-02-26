@@ -7,3 +7,9 @@ __pycache__/
 .pytest_cache/
 .coverage
 htmlcov/
+
+# frontend deps
+serai-frontend-demo/node_modules/
+
+# image experiment outputs
+image-gen-lab/outputs/

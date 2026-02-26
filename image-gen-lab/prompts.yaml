@@ -1,0 +1,36 @@
+P1:
+  label: "植物/花卉，接近参考图"
+  prompt: "A single cymbidium orchid on pure white background, isolated botanical specimen, soft natural lighting, muted dusty rose and cream tones, editorial fashion photography style, high contrast shadows, film grain texture, shot for System Magazine."
+
+P2:
+  label: "面料材质特写"
+  prompt: "Close-up of silk charmeuse fabric pooling on white surface, extreme macro, soft studio light, ivory and ecru tones, editorial still life, Maison Margiela campaign aesthetic, subtle film grain, minimal composition."
+
+P3:
+  label: "抽象色彩/形状"
+  prompt: "Abstract watercolor wash, cold sage green bleeding into warm bone white, loose gestural brushwork, negative space dominant, no figures, reminiscent of Monet water lilies seen through a foggy lens, printed on uncoated paper texture."
+
+P4:
+  label: "时尚语境的抽象描述"
+  prompt: "The tension between richness and restraint, visualized as a single deep burgundy peony half-open against pale linen, editorial tarot card composition, Acne Studios color palette, minimal typography space at bottom, shot for Vestoj."
+
+P5:
+  label: "面料 + 品牌语境"
+  prompt: "Draped bias-cut silk in cold moss green, the exact shade of quiet luxury, fabric sculpture against neutral ground, Bottega Veneta intrecciato light reference, editorial still life, desaturated, high fashion archive aesthetic."
+
+P6:
+  label: "带排版留白"
+  prompt: "Scattered dried botanical specimens on cream background, pressed flowers and stems, scientific illustration meets fashion editorial, generous white space at top third for title typography, muted palette, Apartamento Magazine aesthetic, flat lay composition."
+
+P2a:
+  label: "面料特写，更接近杂志印刷"
+  prompt: "Soft, slightly out-of-focus close-up of silk charmeuse fabric resting on an off-white surface, gentle natural window light instead of studio lighting, ivory and ecru tones, muted color palette, subtle film grain and uncoated paper texture, photographed for an editorial in Granary magazine, minimal composition with generous negative space, not glossy, not CGI."
+
+P4a:
+  label: "张力 vs 克制，更抽象更平面"
+  prompt: "Editorial tarot card layout showing only a partial deep burgundy peony cropped at the edge of the frame against pale linen, large negative space, muted Acne Studios-inspired palette, soft focus, visible paper texture, printed and slightly faded like a magazine scan, with a quiet strip of empty space at the bottom reserved for minimal serif typography, not hyper-detailed, not HDR."
+
+P5a:
+  label: "面料 + 品牌语境，去掉AI产品照感"
+  prompt: "A flat lay of draped bias-cut silk in cold moss green pinned to an archival board, photographed from directly above, soft diffused daylight, desaturated and muted tones, subtle creases and imperfections in the fabric, Bottega Veneta archive book aesthetic rather than a glossy campaign, uncoated paper printing texture, quiet luxury mood, no sharp reflections, no 3D render look."
+
